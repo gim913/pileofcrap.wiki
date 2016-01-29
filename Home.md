@@ -1,1 +1,3 @@
-Welcome to the pileofcrap wiki!
+Various stuff used in various places.
+
+The license will be relaxed later.
